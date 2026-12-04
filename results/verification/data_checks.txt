@@ -1,0 +1,7 @@
+Full runs: 1120
+Measured original requests (sum over runs): 302294807
+All outcomes partition original requests.
+All reported session violations: 0.
+All retry counts are bounded.
+All individual summaries match summary_all.csv.
+All individual configuration and server statistics files present.

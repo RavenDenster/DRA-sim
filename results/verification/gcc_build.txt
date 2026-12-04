@@ -1,0 +1,3 @@
+[ 33%] Built target simcore
+[ 66%] Built target diameter_sim
+[100%] Built target unit_tests

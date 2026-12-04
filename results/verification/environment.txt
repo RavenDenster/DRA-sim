@@ -1,0 +1,11 @@
+Verification environment
+2026-12-04 18:34:05 UTC
+Linux x86_64
+g++ (Debian 14.2.0-19) 14.2.0
+clang version 17.0.0 (https://github.com/swiftlang/llvm-project.git 10999b6d034fe318f3d56c83bddb6572593a8bb0)
+cmake version 3.31.6
+Python 3.13.5
+numpy 2.3.5
+pandas 2.2.3
+scipy 1.17.0
+matplotlib 3.10.8

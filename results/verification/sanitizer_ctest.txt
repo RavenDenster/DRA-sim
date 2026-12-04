@@ -1,0 +1,10 @@
+Internal ctest changing into directory: /tmp/dra-sanitized
+Test project /tmp/dra-sanitized
+    Start 1: unit
+1/2 Test #1: unit .............................   Passed    0.01 sec
+    Start 2: integration
+2/2 Test #2: integration ......................   Passed    5.04 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   5.06 sec

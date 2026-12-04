@@ -1,0 +1,1 @@
+A001 seed 1: summary.csv reproduced byte for byte

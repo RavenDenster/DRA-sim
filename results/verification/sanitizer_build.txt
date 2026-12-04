@@ -1,0 +1,9 @@
+[ 16%] Building CXX object CMakeFiles/simcore.dir/src/sim.cpp.o
+[ 33%] Linking CXX static library libsimcore.a
+[ 33%] Built target simcore
+[ 66%] Building CXX object CMakeFiles/unit_tests.dir/tests/unit.cpp.o
+[ 66%] Building CXX object CMakeFiles/diameter_sim.dir/src/main.cpp.o
+[ 83%] Linking CXX executable unit_tests
+[100%] Linking CXX executable diameter_sim
+[100%] Built target unit_tests
+[100%] Built target diameter_sim

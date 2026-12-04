@@ -1,0 +1,10 @@
+A: 400 runs, 23.3 s wall
+B: 120 runs, 8.1 s wall
+C: 120 runs, 8.0 s wall
+B2: 60 runs, 2.3 s wall
+C2: 80 runs, 6.4 s wall
+D: 120 runs, 7.9 s wall
+E: 160 runs, 8.6 s wall
+E2: 20 runs, 1.9 s wall
+V: 40 runs, 0.9 s wall
+Completed 1120 runs; all paired traces matched.
